@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfólio de João Vítor Alves Rodrigues, engenheiro de software e IA aplicada. Projetos de sistemas multiagentes, machine learning e desenvolvimento full-stack.">
+  <meta name="theme-color" content="#f7f7f4">
+  <meta property="og:title" content="João Vítor Rodrigues · Engenharia de software e IA">
+  <meta property="og:description" content="Projetos de IA aplicada, código no GitHub e trajetória profissional.">
+  <meta property="og:type" content="website">
+  <title>João Vítor Rodrigues · Engenharia de software e IA</title>
+  <link rel="alternate" hreflang="en" href="en/index.html">
+  <link rel="alternate" hreflang="pt-BR" href="index.html">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body id="inicio">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="progress" aria-hidden="true"></div>
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#inicio" aria-label="João Vítor Alves Rodrigues, início">
+        <span class="monogram" aria-hidden="true">J.</span>
+        <span>João Vítor Alves Rodrigues&#10;</span>
+      </a>
+      <nav aria-label="Navegação principal">
+        <a href="#projetos">Projetos</a>
+        <a href="#repositorios">GitHub</a>
+        <a href="#trajetoria">Trajetória</a>
+      </nav>
+      <div class="header-actions">
+        <div class="language-switch" role="group" aria-label="Idioma">
+          <span aria-label="Português" aria-current="true">PT</span>
+          <a href="en/index.html" lang="en" hreflang="en" aria-label="English" data-language-alternate>EN</a>
+        </div>
+        <a class="button button-outline header-contact" href="#contato">Contato</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero wrap" aria-labelledby="nome">
+      <div class="hero-main">
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow"><span class="mark" aria-hidden="true"></span> Engenharia de software e IA</p>
+          <h1 id="nome">João Vítor <em>Rodrigues</em></h1>
+          <p class="hero-description">Engenheiro de software com ampla experiência em projetos de aplicações corporativas, machine learning e IA generativa. Defino a arquitetura e desenvolvo soluções de IA para automatizar processos e apoiar decisões, da análise do problema à entrega em produção.</p>
+          <div class="actions">
+            <a class="button button-primary" href="#projetos">Explorar projetos</a>
+            <a class="button button-outline" href="curriculo.html">Ver currículo</a>
+          </div>
+        </div>
+
+        <figure class="hero-figure">
+          <div class="portrait">
+            <div class="portrait-mat">
+              <img src="assets/joao-vitor.webp" alt="João Vítor Rodrigues" width="460" height="460" fetchpriority="high">
+            </div>
+            <span class="crop-mark crop-top" aria-hidden="true"></span>
+            <span class="crop-mark crop-bottom" aria-hidden="true"></span>
+          </div>
+          <figcaption>Brasil</figcaption>
+        </figure>
+      </div>
+
+      <dl class="hero-facts">
+        <div><dt>Desenvolvimento de software</dt><dd>Mais de 6 anos</dd></div>
+        <div><dt>Especialidade</dt><dd>Engenharia de software e IA</dd></div>
+        <div><dt>Certificação Google Cloud · 2027</dt><dd>Professional Machine Learning Engineer</dd></div>
+      </dl>
+    </section>
+
+    <section class="wrap section projects" id="projetos" aria-labelledby="titulo-projetos">
+      <header class="section-head" data-reveal>
+        <div>
+          <p class="eyebrow"><span class="mark" aria-hidden="true"></span> Experiência em IA aplicada</p>
+          <h2 id="titulo-projetos">Projetos <em>de IA</em></h2>
+        </div>
+        <p>Estudos de caso que mostram o problema, minha contribuição e a solução entregue.</p>
+      </header>
+
+      <div class="project-grid">
+        <article class="case case-featured" id="atendimento" data-reveal>
+          <div class="case-top">
+            <figure class="case-visual agent-visual" aria-label="Esquema conceitual. A solicitação passa pelo orquestrador e é encaminhada para educação, suporte ou atendimento geral.">
+              <div class="agent-sheet" aria-hidden="true">
+                <div class="agent-node agent-entry">Solicitação</div>
+                <div class="diagram-line"></div>
+                <div class="agent-node agent-router">Orquestrador</div>
+                <div class="diagram-line"></div>
+                <div class="agent-branches">
+                  <span>Educação</span><span>Suporte</span><span>Geral</span>
+                </div>
+              </div>
+            </figure>
+            <div class="case-summary">
+              <p class="eyebrow">Sistemas multiagentes</p>
+              <h3>Atendimento com <em>agentes especializados</em></h3>
+              <p>Um atendimento reúne especialistas de áreas diferentes. O orquestrador encaminha cada solicitação e mantém o contexto quando a conversa muda de assunto.</p>
+              <ul class="stack" aria-label="Tecnologias"><li>Google ADK</li><li>Vertex AI</li><li>A2A</li><li>RAG</li></ul>
+            </div>
+          </div>
+          <details class="case-detail">
+            <summary><span class="detail-label">Ler estudo de caso</span><span class="detail-icon" aria-hidden="true"></span></summary>
+            <div class="case-notes">
+              <div><h4>Desafio</h4><p>Unificar o acesso a serviços com bases de conhecimento distintas. Uma mesma conversa podia começar com uma dúvida sobre cursos e depois exigir suporte.</p></div>
+              <div><h4>Minha contribuição</h4><p>Na equipe de IA, implementei regras de roteamento, passagem de contexto entre especialistas e integrações com ferramentas de busca.</p></div>
+              <div><h4>Entrega</h4><p>Um especialista atende por vez. Se o pedido estiver fora do escopo dos especialistas, o orquestrador encaminha a conversa ao atendimento geral.</p></div>
+            </div>
+          </details>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="wrap section work-section" id="trabalho" aria-labelledby="titulo-trabalho">
+      <header class="section-head" data-reveal>
+        <div>
+          <p class="eyebrow"><span class="mark" aria-hidden="true"></span> Engenharia aplicada</p>
+          <h2 id="titulo-trabalho">O que eu <em>construo</em></h2>
+        </div>
+        <p>Integro modelos de IA a sistemas existentes e estruturo os fluxos de busca, execução e validação que sustentam essas aplicações.</p>
+      </header>
+      <div class="work-list" data-reveal>
+        <details class="work-item" open>
+          <summary>
+            <h3>Sistemas multiagentes</h3>
+            <span>Agentes especializados, coordenados por um orquestrador.</span>
+            <span class="detail-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="work-content">
+            <p class="work-tools"><strong>Ferramentas</strong><br>Google ADK · LangChain · Gemini · Vertex AI Agent Engine</p>
+            <p>Projeto arquiteturas multiagentes com responsabilidades e permissões de acesso a dados e ferramentas definidas para cada agente. O orquestrador distribui tarefas e repassa o contexto necessário a cada etapa. Organizo o fluxo para evitar chamadas desnecessárias e controlar a latência das respostas.</p>
+          </div>
+        </details>
+        <details class="work-item">
+          <summary>
+            <h3>Busca com RAG</h3>
+            <span>Respostas fundamentadas em documentos e bases de conhecimento.</span>
+            <span class="detail-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="work-content">
+            <p class="work-tools"><strong>Ferramentas</strong><br>Vertex AI Search · Embeddings · Busca vetorial</p>
+            <p>Construo pipelines de ingestão e indexação de documentos corporativos. As aplicações consultam o índice por busca vetorial para recuperar trechos relevantes. Organizo fontes e metadados para controlar quais dados podem ser consultados e rastrear os documentos usados em cada resposta.</p>
+          </div>
+        </details>
+        <details class="work-item">
+          <summary>
+            <h3>Agentes com MCP</h3>
+            <span>Ferramentas para consultar serviços e executar tarefas.</span>
+            <span class="detail-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="work-content">
+            <p class="work-tools"><strong>Ferramentas</strong><br>Model Context Protocol · Python · APIs REST</p>
+            <p>Configuro quais ferramentas cada agente pode usar via MCP, com permissões e validação dos parâmetros. Isso permite ao usuário consultar registros no dia a dia ou acionar etapas específicas de um projeto dentro do próprio fluxo de trabalho.</p>
+          </div>
+        </details>
+        <details class="work-item">
+          <summary>
+            <h3>APIs e pipelines de ML</h3>
+            <span>Integrações entre modelos, produtos e fontes de dados.</span>
+            <span class="detail-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="work-content">
+            <p class="work-tools"><strong>Ferramentas</strong><br>FastAPI · Cloud Run · BigQuery · Vertex AI</p>
+            <p>Desenvolvo APIs e pipelines que preparam dados, executam análises e refinam os resultados antes de entregá-los a outros sistemas. Combino controles de acesso e guardrails, como validação de entradas e saídas, para proteger os dados e impedir que resultados inválidos avancem no fluxo.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="wrap section case-followup" id="casos-educacao" aria-labelledby="titulo-casos-educacao">
+      <header class="section-head" data-reveal>
+        <div>
+          <p class="eyebrow"><span class="mark" aria-hidden="true"></span> Aplicações de IA</p>
+          <h2 id="titulo-casos-educacao">Cases em <em>educação</em></h2>
+        </div>
+      </header>
+      <div class="project-grid">
+        <article class="case case-secondary" id="reconhecimento-de-saberes" data-reveal>
+          <div class="case-top">
+            <figure class="case-visual evidence-visual" aria-label="Esquema conceitual. As respostas dos estudantes são relacionadas à matriz de habilidades. As sugestões incluem considerações e evidências para revisão docente.">
+              <div class="evidence-sheet" aria-hidden="true">
+                <div class="evidence-heading"><span>Matriz de habilidades</span><b>Revisão docente</b></div>
+                <div class="evidence-row"><span>Habilidade</span><i></i></div>
+                <div class="evidence-row evidence-selected"><span>Evidência</span><i></i></div>
+                <div class="evidence-row"><span>Considerações</span><i></i></div>
+              </div>
+            </figure>
+            <div class="case-summary">
+              <p class="eyebrow">IA aplicada à educação</p>
+              <h3>Reconhecimento de saberes</h3>
+              <p>Na Educação de Jovens e Adultos (EJA), a IA cruza respostas abertas com a matriz e sugere quais habilidades podem ser reconhecidas, com considerações e evidências para revisão docente.</p>
+              <ul class="stack" aria-label="Tecnologias"><li>Python</li><li>Gemini</li></ul>
+            </div>
+          </div>
+          <details class="case-detail">
+            <summary><span class="detail-label">Ler estudo de caso</span><span class="detail-icon" aria-hidden="true"></span></summary>
+            <div class="case-notes">
+              <div><h4>Desafio</h4><p>A análise manual levava cerca de <strong>15 horas</strong> para relacionar os relatos dos estudantes às habilidades da matriz e reunir evidências. O desafio era agilizar essa etapa e mostrar ao docente de onde vinha cada sugestão.</p></div>
+              <div><h4>Minha contribuição</h4><p>Desenvolvi o pipeline de análise em Python, da validação das respostas à consolidação dos resultados. Integrei a matriz de habilidades e refinei os prompts para que a IA relacionasse as respostas às habilidades e apresentasse considerações e evidências para cada sugestão.</p></div>
+              <div><h4>Entrega</h4><p>A análise por IA leva cerca de <strong>3 a 5 minutos</strong>, seguida de <strong>30 a 60 minutos</strong> de validação docente. Como salvaguardas, o pipeline marca respostas vazias como inválidas e verifica se todas as habilidades previstas foram avaliadas antes de liberar o resultado. O professor confere as considerações e evidências para decidir quais habilidades reconhecer.</p></div>
+            </div>
+          </details>
+        </article>
+
+        <article class="case case-secondary" id="planejamento-docente" data-reveal>
+          <div class="case-top">
+            <figure class="case-visual doc-visual" aria-label="Esquema conceitual. As informações extraídas do PPC orientam a elaboração do plano de aula.">
+              <div class="doc-sheet" aria-hidden="true">
+                <span>PPC</span><i></i><i></i><i></i>
+              </div>
+              <span class="doc-connector" aria-hidden="true"></span>
+              <div class="plan-sheet" aria-hidden="true">
+                <b>Plano de aula</b><span>Capacidades</span><span>Conhecimentos</span><span>Avaliação</span>
+              </div>
+            </figure>
+            <div class="case-summary">
+              <p class="eyebrow">Planejamento pedagógico</p>
+              <h3>Planejamento docente assistido</h3>
+              <p>A IA extrai informações dos Projetos Pedagógicos de Curso (PPCs) e usa esse material para apoiar a elaboração de planos de aula.</p>
+              <ul class="stack" aria-label="Tecnologias"><li>Google ADK</li><li>RAG</li><li>FastAPI</li></ul>
+            </div>
+          </div>
+          <details class="case-detail">
+            <summary><span class="detail-label">Ler estudo de caso</span><span class="detail-icon" aria-hidden="true"></span></summary>
+            <div class="case-notes">
+              <div><h4>Desafio</h4><p>Cada PPC reúne várias unidades curriculares, com capacidades e conhecimentos próprios. O desafio era organizar essas informações por unidade e aproveitá-las nos planos de aula, reduzindo a leitura e a transcrição manual.</p></div>
+              <div><h4>Minha contribuição</h4><p>Desenvolvi um agente com Google ADK que usa RAG para recuperar o conteúdo do PPC referente à unidade curricular selecionada. As sessões mantêm o contexto do planejamento, e a memória permite reaproveitar informações relevantes em interações posteriores. Com base no currículo, o agente propõe estratégias como estudos de caso, pesquisas, projetos e resolução de problemas.</p></div>
+              <div><h4>Entrega</h4><p>O agente gera um plano de aula com objetivos, capacidades a desenvolver, conhecimentos, sequência de atividades, estratégias de aprendizagem e critérios de avaliação. O docente pode revisar e adaptar o plano às necessidades da turma.</p></div>
+            </div>
+          </details>
+        </article>
+      </div>
+    </section>
+
+    <section class="repository-band" id="repositorios" aria-labelledby="titulo-repositorios">
+      <div class="wrap section repository-section">
+        <header class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="mark" aria-hidden="true"></span> JoaoVitorAR</p>
+            <h2 id="titulo-repositorios">Projetos no <em>GitHub</em></h2>
+          </div>
+          <a class="button button-outline inverse" href="https://github.com/JoaoVitorAR" target="_blank" rel="noopener noreferrer">Perfil no GitHub</a>
+        </header>
+        <ul class="repo-list">
+          <li data-reveal><a href="https://github.com/JoaoVitorAR/Habits-Setup" target="_blank" rel="noopener noreferrer"><strong>Habits</strong><span>Registro de hábitos com web, aplicativo mobile e API.</span><span class="repo-tech">TypeScript · Fastify · Expo</span><span class="repo-action">Repositório</span></a></li>
+          <li data-reveal><a href="https://github.com/JoaoVitorAR/cloudmart" target="_blank" rel="noopener noreferrer"><strong>CloudMart</strong><span>Frontend de uma loja demonstrativa com catálogo, carrinho e interface de suporte por IA.</span><span class="repo-tech">React · Vite · Docker</span><span class="repo-action">Repositório</span></a></li>
+          <li data-reveal><a href="https://github.com/JoaoVitorAR/SalesWebAPP" target="_blank" rel="noopener noreferrer"><strong>SalesWebAPP</strong><span>Aplicação de vendas com banco relacional e ambiente reproduzível via Docker Compose.</span><span class="repo-tech">C# · ASP.NET Core · MySQL</span><span class="repo-action">Repositório</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="wrap section experience" id="trajetoria" aria-labelledby="titulo-trajetoria">
+      <header class="section-head" data-reveal>
+        <div>
+          <p class="eyebrow"><span class="mark" aria-hidden="true"></span> Experiência profissional</p>
+          <h2 id="titulo-trajetoria">Minha <em>trajetória</em></h2>
+        </div>
+        <p>Comecei no desenvolvimento full-stack e hoje aplico essa base de engenharia a sistemas de IA.</p>
+      </header>
+      <div class="experience-grid">
+        <ol class="timeline">
+          <li data-reveal>
+            <p class="eyebrow">Abr 2025 · Atual</p>
+            <h3>AI &amp; Machine Learning Engineer</h3>
+            <p class="employer">Be Solution Data Intelligence</p>
+            <p>Desenvolvo aplicações de IA generativa e sistemas multiagentes com Google ADK e Vertex AI Agent Engine. Uso RAG para conectar modelos a bases de conhecimento corporativas e integro ferramentas aos agentes via MCP e APIs em Python com FastAPI. Também construo pipelines de dados e machine learning no Google Cloud com BigQuery, Cloud Run e Cloud Storage.</p>
+          </li>
+          <li data-reveal>
+            <p class="eyebrow">Fev 2024 · Abr 2025</p>
+            <h3>Machine Learning Engineer</h3>
+            <p class="employer">WH1 Cloud</p>
+            <p>Desenvolvi aplicações de machine learning em Python, do processamento de dados à construção de modelos para análise. Também criei soluções de Business Intelligence, automatizei processos internos e desenvolvi APIs para integrar sistemas.</p>
+          </li>
+          <li data-reveal>
+            <p class="eyebrow">Dez 2020 · Jul 2023</p>
+            <h3>Software Developer</h3>
+            <p class="employer">Tata Consultancy Services</p>
+            <p>Implementei novas funcionalidades em aplicações corporativas com Java no backend e Angular e TypeScript no frontend. Criei e consumi APIs REST para integrar sistemas, trabalhei com bancos de dados relacionais e escrevi testes. Também corrigi bugs e evoluí aplicações em equipes que usavam Scrum e Kanban.</p>
+          </li>
+        </ol>
+        <aside class="credentials" id="formacao" aria-labelledby="titulo-formacao" data-reveal>
+          <h3 id="titulo-formacao">Formação e <em>certificação</em></h3>
+          <dl>
+            <div><dt>Professional Machine Learning Engineer</dt><dd>Google Cloud · Obtida em 2024</dd>
+              <dd>Renovada em dezembro de 2026 · Válida até dezembro de 2027</dd></div>
+            <div><dt>Pós-graduação em Engenharia de Software em IA Aplicada</dt><dd>UNIPDS · Em andamento</dd></div>
+            <div><dt>Bacharelado em Ciência da Computação</dt><dd>UNIFOR-MG · 2020</dd></div>
+          </dl>
+          <a class="button button-outline" href="curriculo.html">Currículo completo</a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="wrap section stack-section" id="stack" aria-labelledby="titulo-stack">
+      <header class="section-head" data-reveal>
+        <div>
+          <p class="eyebrow"><span class="mark" aria-hidden="true"></span> Tecnologias</p>
+          <h2 id="titulo-stack">Minha <em>stack</em></h2>
+        </div>
+      </header>
+      <dl class="toolkit" data-reveal>
+        <div><dt>IA e LLMs</dt><dd>Gemini, Claude, OpenAI, Google ADK, LangChain, LangGraph, RAG, MCP, embeddings e busca vetorial.</dd></div>
+        <div><dt>Machine Learning</dt><dd>scikit-learn, TensorFlow, PyTorch, Pandas, NumPy e BigQuery ML.</dd></div>
+        <div><dt>Google Cloud</dt><dd>Vertex AI, Agent Engine, BigQuery, Cloud Run, Cloud Storage, AlloyDB, Spanner e Secret Manager.</dd></div>
+        <div><dt>Backend</dt><dd>Python, FastAPI, Java, Spring Boot, Node.js, APIs REST e Docker.</dd></div>
+        <div><dt>Frontend</dt><dd>React, React Native, Angular, TypeScript, JavaScript, HTML e CSS.</dd></div>
+        <div><dt>Dados e ferramentas</dt><dd>PostgreSQL, SQL Server, MySQL, Oracle, Git, GitHub, GitLab e Azure DevOps.</dd></div>
+      </dl>
+    </section>
+
+    <footer class="contact" id="contato" aria-labelledby="titulo-contato">
+      <div class="wrap contact-main" data-reveal>
+        <div>
+          <p class="eyebrow"><span class="mark" aria-hidden="true"></span> Contato</p>
+          <h2 id="titulo-contato">Vamos <em>conversar?</em></h2>
+          <p>Sobre engenharia de software, IA aplicada ou uma oportunidade de trabalhar juntos.</p>
+        </div>
+        <div class="actions contact-links">
+          <a class="button button-light" href="https://www.linkedin.com/in/jo%C3%A3o-v%C3%ADtor-rodrigues/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a class="button button-outline inverse" href="mailto:jvalves1998@outlook.com.br">E-mail</a>
+          <a class="button button-outline inverse" href="https://github.com/JoaoVitorAR" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+      <div class="wrap footer-line"><span>João Vítor Alves Rodrigues</span><a href="#inicio">Voltar ao início</a></div>
+    </footer>
+  </main>
+</body>
+</html>
